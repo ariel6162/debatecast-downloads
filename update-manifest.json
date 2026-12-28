@@ -1,1 +1,12 @@
-{"apkFileName":"debatecast-v2.0.4.apk","apkUrl":"https://github.com/ariel6162/debatecast-downloads/releases/download/v2.0.4/debatecast-v2.0.4.apk","minAndroidSdk":29,"publishedAt":"2026-12-27T12:03:00Z","releaseNotes":"למידה מפרקים מלאים: האפליקציה מורידה 3 פרקים מלאים, מתמללת אותם על המכשיר ברקע (עם נוטיפיקציית התקדמות וסיום, והמשך אחרי הפרעה) ולומדת מהם מבנה, פתיח, קטעים וסגירה. תיקוני איכות: מקורות מחקר רלוונטיים בלבד, כיסוי פרטים קונקרטיים מהנושא, ניקוי catchphrases וציטוטים, אישור לא נחסם על תיקונים אוטומטיים. אפשרות כתיבת תסריט בענן עם מפתח API אישי (כבוי כברירת מחדל).","releaseTitle":"DebateCast v2.0.4","sha256":"faa6559ecf38a39879cf2d8190185be8471ab65af662fc3b3d72d0a52b144c90","size":76900421,"versionCode":11,"versionName":"2.0.4"}
+{
+  "apkFileName": "debatecast-v2.0.5.apk",
+  "apkUrl": "https://github.com/ariel6162/debatecast-downloads/releases/download/v2.0.5/debatecast-v2.0.5.apk",
+  "minAndroidSdk": 29,
+  "publishedAt": "2026-12-28T12:35:00Z",
+  "releaseNotes": "התלהבות ופתיח מדויק: האפליקציה לומדת מהתמלולים את טקס הפתיחה המדויק (המגישים מציגים זה את זה ואז שם התוכנית) ואוכפת אותו בתסריט, עם פרופיל אנרגיה, תגובות חיות והנחיות רגש לכל תור. מגישים קיימים נלמדים מחדש אוטומטית.",
+  "releaseTitle": "DebateCast v2.0.5",
+  "sha256": "8046c0a3f287537ce2c2f3bc1ba7b4b66e58c5d45ec29ff4feb6b6e558f24ac3",
+  "size": 77023301,
+  "versionCode": 12,
+  "versionName": "2.0.5"
+}
